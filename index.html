@@ -94,14 +94,10 @@ map.fitBounds(geojsonLayer.getBounds());
 const legend = L.control({ position: 'bottomright' });
 legend.onAdd = function () {
   const div = L.DomUtil.create('div', 'legend');
-  div.innerHTML = `
-    <h4>🏘️ Land Use</h4>
-    <div class="legend-item"><span class="legend-color" style="background:#8B4513;"></span> Residential</div>
-    <div class="legend-item"><span class="legend-color" style="background:#FF0000;"></span> Commercial</div>
-    <div class="legend-item"><span class="legend-color" style="background:#228B22;"></span> Agricultural</div>
-    <div class="legend-item"><span class="legend-color" style="background:#FFA500;"></span> Industrial</div>
-    <div class="legend-item"><span class="legend-color" style="background:#800080;"></span> Institutional</div>
-    <div class="legend-item"><span class="legend-color" style="background:#999999;"></span> Other</div>
+  div.innerHTML = `<h4>🏘️ Land Use</h4>
+<div class="legend-item"><span class="legend-color" style="background:violet;"></span> Residential</div>
+<div class="legend-item"><span class="legend-color" style="background:yellow;"></span> Commercial</div>
+<div class="legend-item"><span class="legend-color" style="background:#adde49;"></span> Agricultural</div>
   `;
   return div;
 };
